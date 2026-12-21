@@ -1,0 +1,30 @@
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+
+# ===== IDEs =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ===== Java / Maven =====
+target/
+*.class
+*.log
+hs_err_pid*
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Node / Angular =====
+node_modules/
+dist/
+.angular/
+coverage/
+
+# ===== Segredos e ambiente =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
